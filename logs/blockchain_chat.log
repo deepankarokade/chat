@@ -1,0 +1,93 @@
+2026-02-17 23:14:15,059 - INFO - Chat manager initialized with account: ZXPZMBXUSHMLSJ4W5KEBU75TPF3DLQQS25RVAV5N7G5OU7P5KTXHM2ZSUY
+2026-02-17 23:14:16,057 - INFO -   WebSocket: ws://0.0.0.0:8000/ws
+2026-02-17 23:14:16,057 - INFO -   Blockchain: https://testnet-api.algonode.cloud
+2026-02-17 23:14:16,057 - INFO -   App ID: 0
+2026-02-17 23:15:50,321 - INFO - Chat manager initialized with account: ZXPZMBXUSHMLSJ4W5KEBU75TPF3DLQQS25RVAV5N7G5OU7P5KTXHM2ZSUY
+2026-02-17 23:15:50,375 - INFO - Blockchain Chat API starting...
+2026-02-17 23:15:50,375 - INFO -   WebSocket: ws://0.0.0.0:8000/ws
+2026-02-17 23:15:50,375 - INFO -   Blockchain: https://testnet-api.algonode.cloud
+2026-02-17 23:15:50,375 - INFO -   App ID: 0
+2026-02-17 23:22:37,252 - INFO - Client connected. Total: 1
+2026-02-17 23:27:12,458 - INFO - Client connected. Total: 2
+2026-02-17 23:27:28,501 - INFO - Message from Deepankar: Hello
+2026-02-17 23:27:28,502 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:27:43,948 - INFO - Client connected. Total: 3
+2026-02-17 23:27:50,737 - INFO - Message from Hacker: How are you
+2026-02-17 23:27:50,737 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:28:04,500 - INFO - Message from Deepankar: I am great nigga
+2026-02-17 23:28:04,501 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:28:20,289 - INFO - Message from Hacker: really coz I know ur location
+2026-02-17 23:28:20,290 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:31:51,746 - INFO - Chat manager initialized with account: ZXPZMBXUSHMLSJ4W5KEBU75TPF3DLQQS25RVAV5N7G5OU7P5KTXHM2ZSUY
+2026-02-17 23:31:51,791 - INFO - Blockchain Chat API starting...
+2026-02-17 23:31:51,791 - INFO -   WebSocket: ws://0.0.0.0:8000/ws
+2026-02-17 23:31:51,791 - INFO -   Blockchain: https://testnet-api.algonode.cloud
+2026-02-17 23:31:51,791 - INFO -   App ID: 0
+2026-02-17 23:31:51,984 - INFO - Client connected. Total: 1
+2026-02-17 23:31:51,984 - INFO - Client connected. Total: 2
+2026-02-17 23:31:52,949 - INFO - Client connected. Total: 3
+2026-02-17 23:31:52,951 - INFO - Client connected. Total: 4
+2026-02-17 23:31:56,718 - INFO - Client disconnected. Total: 3
+2026-02-17 23:31:56,722 - INFO - Client disconnected
+2026-02-17 23:31:56,724 - INFO - Client disconnected. Total: 2
+2026-02-17 23:31:56,724 - INFO - Client disconnected
+2026-02-17 23:31:57,036 - INFO - Client connected. Total: 3
+2026-02-17 23:32:04,659 - INFO - Client disconnected. Total: 2
+2026-02-17 23:32:04,661 - INFO - Client disconnected
+2026-02-17 23:32:04,972 - INFO - Client connected. Total: 3
+2026-02-17 23:32:11,383 - INFO - Message from Deeps: Hello Hacker
+2026-02-17 23:32:11,384 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:32:22,614 - INFO - Message from Hacker: Hello Deeps or should I say Deepankar
+2026-02-17 23:32:22,614 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:34:22,413 - INFO - Client disconnected. Total: 2
+2026-02-17 23:34:22,413 - INFO - Client disconnected
+2026-02-17 23:34:22,413 - INFO - Client disconnected. Total: 1
+2026-02-17 23:34:22,413 - INFO - Client disconnected
+2026-02-17 23:34:22,413 - INFO - Client disconnected. Total: 0
+2026-02-17 23:34:22,413 - INFO - Client disconnected
+2026-02-17 23:34:22,523 - INFO - Blockchain Chat API shutting down...
+2026-02-17 23:35:04,007 - INFO - Chat manager initialized with account: ZXPZMBXUSHMLSJ4W5KEBU75TPF3DLQQS25RVAV5N7G5OU7P5KTXHM2ZSUY
+2026-02-17 23:35:04,056 - INFO - Blockchain Chat API starting...
+2026-02-17 23:35:04,056 - INFO -   WebSocket: ws://0.0.0.0:8000/ws
+2026-02-17 23:35:04,056 - INFO -   Blockchain: https://testnet-api.algonode.cloud
+2026-02-17 23:35:04,056 - INFO -   App ID: 0
+2026-02-17 23:35:04,516 - INFO - Client connected. Total: 1
+2026-02-17 23:35:07,963 - INFO - Client connected. Total: 2
+2026-02-17 23:35:07,967 - INFO - Client connected. Total: 3
+2026-02-17 23:35:12,062 - INFO - Client disconnected. Total: 2
+2026-02-17 23:35:12,064 - INFO - Client disconnected
+2026-02-17 23:35:12,383 - INFO - Client connected. Total: 3
+2026-02-17 23:35:14,269 - INFO - Client disconnected. Total: 2
+2026-02-17 23:35:14,270 - INFO - Client disconnected
+2026-02-17 23:35:14,587 - INFO - Client connected. Total: 3
+2026-02-17 23:35:24,788 - INFO - Message from Deeps: Whaddup nigga
+2026-02-17 23:35:24,789 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:35:34,229 - INFO - Message from Hacker: Nothing Vanilla
+2026-02-17 23:35:34,229 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:43:46,864 - INFO - Client disconnected. Total: 2
+2026-02-17 23:43:46,865 - INFO - Client disconnected
+2026-02-17 23:43:52,985 - INFO - Client disconnected. Total: 1
+2026-02-17 23:43:52,985 - INFO - Client disconnected
+2026-02-17 23:43:52,985 - INFO - Client disconnected. Total: 0
+2026-02-17 23:43:52,985 - INFO - Client disconnected
+2026-02-17 23:43:53,096 - INFO - Blockchain Chat API shutting down...
+2026-02-17 23:43:55,035 - INFO - Chat manager initialized with account: ZXPZMBXUSHMLSJ4W5KEBU75TPF3DLQQS25RVAV5N7G5OU7P5KTXHM2ZSUY
+2026-02-17 23:43:55,075 - INFO - Blockchain Chat API starting...
+2026-02-17 23:43:55,075 - INFO -   WebSocket: ws://0.0.0.0:8000/ws
+2026-02-17 23:43:55,075 - INFO -   Blockchain: https://testnet-api.algonode.cloud
+2026-02-17 23:43:55,076 - INFO -   App ID: 0
+2026-02-17 23:43:56,968 - INFO - Client connected. Total: 1
+2026-02-17 23:43:56,969 - INFO - Client connected. Total: 2
+2026-02-17 23:43:57,173 - INFO - Client connected. Total: 3
+2026-02-17 23:44:02,177 - INFO - Client disconnected. Total: 2
+2026-02-17 23:44:02,178 - INFO - Client disconnected
+2026-02-17 23:44:06,920 - INFO - Client connected. Total: 3
+2026-02-17 23:44:28,447 - INFO - Message from Hacker2: Hello
+2026-02-17 23:44:28,448 - WARNING - APP_ID not set. Using demo mode (no blockchain)
+2026-02-17 23:45:26,587 - INFO - Client disconnected. Total: 2
+2026-02-17 23:45:26,587 - INFO - Client disconnected
+2026-02-17 23:45:26,587 - INFO - Client disconnected. Total: 1
+2026-02-17 23:45:26,587 - INFO - Client disconnected
+2026-02-17 23:45:26,587 - INFO - Client disconnected. Total: 0
+2026-02-17 23:45:26,587 - INFO - Client disconnected
+2026-02-17 23:45:26,695 - INFO - Blockchain Chat API shutting down...
